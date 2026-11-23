@@ -56,7 +56,8 @@
    "priceRange": "Desde USD 1,500",
    "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Cusco",
+    "streetAddress": "Larapa",
+    "addressLocality": "San Jerónimo",
     "addressRegion": "Cusco",
     "addressCountry": "PE"
    },
@@ -537,6 +538,16 @@ footer{background:var(--bg-alt);color:var(--muted);padding:72px 0 40px;font-size
   .scroll-cue::after{animation:none}
 }
 #nl-badge-frame{display:none!important}
+.season{background:#6E1423;color:#F6EDE3}
+.season a{display:grid;grid-template-columns:1fr;color:inherit;text-decoration:none;max-width:1200px;margin:0 auto}
+.season img{width:100%;height:220px;object-fit:cover;display:block}
+.season-txt{display:flex;flex-direction:column;gap:8px;justify-content:center;padding:28px 24px 32px}
+.season-txt small{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#D9B77A}
+.season-txt b{font-family:var(--serif);font-weight:300;font-size:clamp(28px,4vw,40px);line-height:1.1}
+.season-txt b em{font-style:italic;color:#E8C98F}
+.season-txt>span{font-size:14px;opacity:.9}
+@media(min-width:800px){.season a{grid-template-columns:1fr 1fr}.season img{height:100%;min-height:300px}.season-txt{padding:40px 56px}}
+.season a:hover .season-txt>span{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -647,6 +658,15 @@ footer{background:var(--bg-alt);color:var(--muted);padding:72px 0 40px;font-size
     </div>
   </div>
 </section>
+
+<!-- Temporada: Sesiones de Navidad (quitar después del 15 de diciembre) -->
+<aside class="season" aria-label="Sesiones de Navidad">
+  <a href="/navidad">
+    <img src="/media/navidad/rojo-1.jpg" alt="Set navideño Terciopelo rojo en el estudio de Albaside" width="1400" height="934" loading="lazy">
+    <span class="season-txt"><small>Esta temporada · del 20 de noviembre al 15 de diciembre</small><b>Sesiones de fotos de <em>Navidad</em> en el estudio</b><span id="seasonPrice">Tres sets navideños, desde S/ 280 en preventa · Ver sets y reservar →</span></span>
+  </a>
+</aside>
+<script>(function(){var n=new Date(),s=document.querySelector('.season'),p=document.getElementById('seasonPrice');if(n>=new Date('2026-12-16T00:00:00-05:00')){s&&s.remove();return}if(n>=new Date('2026-12-01T00:00:00-05:00')&&p)p.textContent='Tres sets navideños, desde S/ 350 · Ver sets y reservar →'})();</script>
 
 <!-- 8.5 · REEL: ¿Qué pasa si un fotógrafo y una videógrafa se casan? -->
 <section class="bg-alt" id="reel">

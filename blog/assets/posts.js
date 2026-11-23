@@ -2,6 +2,8 @@
 // Para publicar un post nuevo: agrega UNA línea aquí (y su URL al sitemap.xml). related.js hace el resto.
 window.ALBASIDE_POSTS = [
   // --- Español ---
+  {lang:'es', url:'/blog/sesion-de-fotos-navidad-cusco', tag:'Sesiones', img:'/media/navidad/rojo-1.jpg',
+   title:'Sesión de fotos de Navidad en Cusco: sets, precios y qué ponerse', summary:'Tres sets navideños en nuestro estudio de Larapa, paquetes desde S/ 280, fechas y qué ropa llevar.'},
   {lang:'es', url:'/blog/boda-en-tambo-del-inka', tag:'Destinos', img:'c59d7dfc-e532-4582-9f51-4b74ff493ba5.jpg.jpg',
    title:'Casarte en Tambo del Inka: lo que debes saber para tu foto y video', summary:'Espacios, luz, traslados y consejos para tu boda en Tambo del Inka, en el Valle Sagrado.'},
   {lang:'es', url:'/blog/cuanto-cuesta-fotografo-de-bodas-en-cusco', tag:'Precios', img:'DSC04301',

@@ -14,7 +14,7 @@
   var esc = function(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); };
   var title = lang === 'en' ? 'You may also like' : 'Quizás te interese';
   box.innerHTML = '<div class="wrap"><h2>'+title+'</h2><div class="cards">' + picks.map(function(p){
-    return '<a class="card" href="'+p.url+'"><img loading="lazy" alt="'+esc(p.title)+'" src="https://res.cloudinary.com/f3h66ynr/image/upload/q_auto,f_auto,w_600,h_450,c_fill,g_auto/'+p.img+'">'+
+    return '<a class="card" href="'+p.url+'"><img loading="lazy" alt="'+esc(p.title)+'" src="'+(p.img.charAt(0)==='/'?p.img:'https://res.cloudinary.com/f3h66ynr/image/upload/q_auto,f_auto,w_600,h_450,c_fill,g_auto/'+p.img)+'" style="aspect-ratio:4/3;object-fit:cover">'+
       '<div><span>'+esc(p.tag)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p></div></a>';
   }).join('') + '</div></div>';
 })();
